@@ -1,1 +1,1 @@
-Welcome to the phpcf wiki!
+[Стандарт форматирования Badoo](https://github.com/badoo/phpcf/wiki/Стандарт-форматирования-Badoo)
